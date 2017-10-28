@@ -6,13 +6,13 @@ A-A
 
 Ä-Ə
 
-Å-Kratší A
+Å-Kratší A. Vlastně je o půlku normálního A zkráceno 
 
 Ą-Nosové A
 
 Á-Dlouhé A
 
-Â-Ua
+Â-wa
 
 B-B
 
@@ -40,11 +40,11 @@ E-E
 
 Ę-nosové E
 
-Ė-kratší E
+Ė-kratší E je stejně jako å o půlku zkráceno
 
 É-É
 
-Ê-Ue
+Ê-we
 
 F-F
 
@@ -58,9 +58,9 @@ I-I
 
 Í-í
 
-Î-Uy
+Î-wy
 
-ı-náhrada za apostrof
+ı-náhrada za apostrof NIKDY SE NEČTE jde o velmi krátkou mezeru vlastně přerušené vyslovování
 
 J-J
 
