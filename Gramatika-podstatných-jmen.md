@@ -116,7 +116,45 @@ pády	Vzor:m   	Vzor:ž	        Vzor:str
 
 8.p	pfyzılatom	Kićamåķ  	Moňorotå
 
+množný neživotný
 
 
+1.p   börekom         brońkom          ódzėnkom
+         
+2.p   börekowúth      brońkach         ódzėnkåkh
+
+3.p   börekom         broňkom          ódzėnkâkh
+
+4.p   börekÿ          broňki           ódzėnki
+
+5.p   börkowja        broňkowîće       ódzėnkî
+
+6.p   börkokh         broňkokhakh      ódzėnkakh
+
+7.p   börkami         broňkami         ódzėnkamî
+
+8.p   börköm          broňöm           ódzėnkamach
+
+
+duální množný
+
+1.p pôłıłïtěreaf
+
+2.p połıłïtěreaty
+
+3.p pôłıłïtěreuf
+
+4.p  pôłıłïtěrethy
+
+5.p  pôłıłïtěkhat
+
+6.p pôłıłïtěreomatakh
+
+7.p pôłıłïtěryty
+
+8.p  pôłıłłïtěråm
+
+
+Zpodstanělá slovesa se skloňují podle vzoru ženského neživotného tedy broń.
 
 
