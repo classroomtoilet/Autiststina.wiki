@@ -1,0 +1,1 @@
+jeho (ěgo)-> ho (go)
