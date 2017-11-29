@@ -1,0 +1,1 @@
+Opak se vytvoří tak, že se přidá předpona njě. 
