@@ -1,7 +1,8 @@
 Ve všech ohebných slovních druzích kromě sloves se používají pády ovšem s jinými koncovkami
 
    jednotné     množné
-1.p     
+
+1.p             ę
 
 2.p    -g      -ga
 
