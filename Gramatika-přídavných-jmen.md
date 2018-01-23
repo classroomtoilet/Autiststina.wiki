@@ -21,3 +21,8 @@ přivlastnovací- śabaķyj
 8.p   haıdÿjěgom    krěpkegom     śabaķyjěgom
 
 množné číslo szczu
+
+pro tvrdý rod můžou být formy
+mladý - haıdÿj
+mladá - haıdÿjyća
+mladé - haıdÿjdzė
