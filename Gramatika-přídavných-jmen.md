@@ -24,5 +24,13 @@ množné číslo szczu
 
 pro tvrdý rod můžou být formy
 mladý - haıdÿj
+
 mladá - haıdÿjyća
+
 mladé - haıdÿjdzė
+
+stupňování-
+
+2. předpona:ałı
+
+3. koncovka szjě
