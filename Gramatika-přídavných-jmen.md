@@ -19,3 +19,5 @@ přivlastnovací- śabaķyj
 7.p   haıdÿjěgÿ     krěpkegi     śabaķyjïgowna
 
 8.p   haıdÿjěgom    krěpkegom     śabaķyjěgom
+
+množné číslo szczu
