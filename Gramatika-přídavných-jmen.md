@@ -22,6 +22,23 @@ přivlastnovací- śabaķyj
 
 množné číslo szczu
 
+1.p  -szczu
+
+2.p   -gow
+
+3.p   -jęgow
+
+4.p  -jągow
+
+5.p 
+
+6.p   -jïgöw
+
+7.p -jågow
+
+8.p  jägów
+
+
 pro tvrdý rod můžou být formy
 mladý - haıdÿj
 
