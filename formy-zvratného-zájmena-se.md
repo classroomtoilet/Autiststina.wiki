@@ -1,3 +1,3 @@
 se-szepko
 
-si-szepki
+si-szipko
