@@ -2,139 +2,173 @@ Abeceda:
 
 
 
-A-A
+A А-A
 
-Ä-Ə
+Ә Ä-Ə
 
-Å-Kratší A. Vlastně je o půlku normálního A zkráceno 
+А- Å-Kratší A. Vlastně je o půlku normálního A zkráceno 
 
-Ą-Nosové A
+А. Ą-Nosové A
 
-Á-Dlouhé A
+Аа Á-Dlouhé A
 
-Â-wa
+Ўа Â-wa
 
-B-B
+Б B-B
 
-Bh-Bh
+Бґ Bh-Bh
 
-C-C
+Ц C-C
 
-Ć-Ts
+Тс Ć-Ts
 
-Cz-Č
+Ч Cz-Č
 
-Ch-Ch
+Х Ch-Ch
 
-D-D
+Д D-D
 
-Đ-Dž
+Ҕ Đ-Dž
 
-Ď-Ď
+Дь Ď-Ď
 
-Dz-Dz
+Дз Dz-Dz
 
-E-E
+Э E-E
 
-Ě-Je
+Е Ě-Je
 
-Ę-nosové E
+Э. Ę-nosové E
 
-Ė-kratší E je stejně jako å o půlku zkráceno
+Э- Ė-kratší E je stejně jako å o půlku zkráceno
 
-É-É
+Ээ É-É
 
-Ê-we
+Ўэ Ê-we
 
-F-F
+Ф F-F
 
-G-G
+Г G-G
 
-H-H
+Ґ H-H
 
-I-I
+И I-I
 
-Ï-Ji
+Ї Ï-Ji
 
-Í-í
+Ии Í-í
 
-Î-wy
+Ўы Î-wy
 
-ı-náhrada za apostrof NIKDY SE NEČTE jde o velmi krátkou mezeru vlastně přerušené vyslovování
+; ı-náhrada za apostrof NIKDY SE NEČTE jde o velmi krátkou mezeru vlastně přerušené vyslovování
 
-J-J
+Й J-J
 
-K-K
+К K-K
 
-Ķ-Hrdelní K
+Ҡ Ķ-Hrdelní K
 
-Kh-Ch spojené s chrochtáním
+Кґ Kh-Ch spojené s chrochtáním
 
-L-L
+Л L-L
 
-Ł-Tvrdé L
+Лъ Ł-Tvrdé L
 
-Ľ-Měkké L
+Ль Ľ-Měkké L
 
-Ĺ-Dlouhé L
+Лл Ĺ-Dlouhé L
 
-M-M
+М M-M
 
-N-N
+Н N-N
 
-Ng-Ng
+Нг Ng-Ng
 
-Ň-Ň
+Нь Ň-Ň
 
-Ń-dlouhé n
+Нн Ń-dlouhé n
 
-O-O 
+О O-O 
 
-Ö-Əo
+Ө Ö-Əo
 
-Ô-Uo
+Ўо Ô-Uo
 
-Ó-dlouhé O
+Оо Ó-dlouhé O
 
-P-P
+П P-P
 
-Pf-Pf
+Пф Pf-Pf
 
-Ph-spojené p a h
+Пґ Ph-spojené p a h
 
-R-R
+Р R-R
 
-Ŕ-Dlouhé R
+Рр Ŕ-Dlouhé R
 
-Rz-Ř
+Рж Rz-Ř
 
-S-S
+С S-S
 
-Ś-Dlouhé S
+Сс Ś-Dlouhé S
 
-Sz-Š
+Ш Sz-Š
 
-T-T
+Т T-T
 
-Th-θ
+Тґ Th-θ
 
-U-U  
+У U-U  
 
-Ú-Dlouhé U
+Уу Ú-Dlouhé U
 
-V-V 
+В V-V 
 
-W-W
+Ў W-W
 
-Y-Y
+Ы Y-Y
 
-Ÿ-Û
+Ү Ÿ-Û
 
-Z-Z
+З Z-Z
 
-Ż-Ž
+Ж Ż-Ž
 
-Ź-dlouhé Z
+Зз Ź-dlouhé Z
+
+Я Ja-Ja
+
+Ё Jo-Jo
+
+Ю Ju-Ju
+
+Щ Szcz-Šč
+
+Йә Jä-JƏ
+
+Я- Jå-J+zkracené a
+
+Я. Ją- J+nosové a
+
+Яа Já-Já
+
+Йўа Jâ-Jwa
+
+Е.  Ję-J+nosové e
+
+Е- Jė- J+krácené e
+
+Йўэ Jê-Jwe
+
+Еэ  Jé-Jé
+
+Йө  Jö-JƏo
+
+Йўо Jô -Jwo
+
+Ёо Jó-Jó
+
+Йү  Jÿ-Jû
 
 
 
