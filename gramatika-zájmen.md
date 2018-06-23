@@ -17,3 +17,4 @@ Ve všech ohebných slovních druzích kromě sloves se používají pády ovše
 7.p  -f        -fa
 
 8.p   -j      -ja
+
