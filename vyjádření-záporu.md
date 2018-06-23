@@ -1,0 +1,1 @@
+zápor se vyjadřuje přidáním slova ne -náj před slovo
